@@ -1,0 +1,4 @@
+node_type,name,latitude,longitude,station_id
+weather,Weather_1,52.199488,0.127661,0
+weather,Weather_2,52.21109,0.09173,1
+weather,Weather_3,52.2099,0.11162,2
